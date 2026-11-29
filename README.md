@@ -2,7 +2,7 @@
 
 Materials from the hands-on workshop for staff and postgraduates at the School of Biological Sciences (PPSK), Universiti Sains Malaysia.
 
-Assoc. Prof. Dr. Nik Fadzly N. Rosely, PPSK Digital Champion
+Assoc. Prof. Dr. Nik Fadzly N. Rosely, 
 
 ## What is here
 
