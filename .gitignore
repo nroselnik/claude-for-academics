@@ -1,0 +1,4 @@
+__pycache__/
+.ipynb_checkpoints/
+*_synthetic_twin/
+.DS_Store

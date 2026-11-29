@@ -1,0 +1,91 @@
+Sample ID,Replicate,Treatment,Run date,Absorbance 595nm,Protein ug/mL,Blank corrected,Analyst
+S00,1,Control,2026-08-03,1.063,54.1,1.018,Aina Rahman
+S00,2,Control,2026-08-03,0.933,47.33,0.888,Aina Rahman
+S00,3,Control,2026-08-03,0.855,43.22,0.81,Aina Rahman
+S01,1,Extract 1 mg/mL,2026-08-03,0.583,29.06,0.538,Aina Rahman
+S01,2,Extract 1 mg/mL,2026-08-03,0.438,21.54,0.393,Aina Rahman
+S01,3,Extract 1 mg/mL,2026-08-03,0.531,26.35,0.486,Aina Rahman
+S02,1,Extract 5 mg/mL,2026-08-03,0.386,18.8,0.341,Aina Rahman
+S02,2,Extract 5 mg/mL,2026-08-03,0.092,<LOD,0.047,Aina Rahman
+S02,3,Extract 5 mg/mL,2026-08-03,0.097,<LOD,0.052,Daniel Lim
+S03,1,Control,2026-08-03,0.816,41.19,0.771,Daniel Lim
+S03,2,Control,2026-08-03,0.869,43.96,0.824,Daniel Lim
+S03,3,Control,2026-08-03,0.881,44.6,0.836,Aina Rahman
+S04,1,Extract 1 mg/mL,2026-08-03,0.677,33.95,0.632,Daniel Lim
+S04,2,Extract 1 mg/mL,2026-08-03,0.602,30.06,0.557,Aina Rahman
+S04,3,Extract 1 mg/mL,2026-08-03,0.724,36.4,0.679,Daniel Lim
+S05,1,Extract 5 mg/mL,2026-08-03,0.08,<LOD,0.035,Aina Rahman
+S05,2,Extract 5 mg/mL,2026-08-03,0.105,<LOD,0.06,Daniel Lim
+S05,3,Extract 5 mg/mL,2026-08-03,0.275,13.02,0.23,Daniel Lim
+S06,1,Control,2026-08-03,0.878,44.47,0.833,Aina Rahman
+S06,2,Control,2026-08-03,0.98,49.77,0.935,Aina Rahman
+S06,3,Control,2026-08-03,0.829,41.9,0.784,Daniel Lim
+S07,1,Extract 1 mg/mL,2026-08-03,0.671,33.64,0.626,Daniel Lim
+S07,2,Extract 1 mg/mL,2026-08-03,0.646,32.38,0.601,Daniel Lim
+S07,3,Extract 1 mg/mL,2026-08-03,0.654,32.75,0.609,Daniel Lim
+S08,1,Extract 5 mg/mL,2026-08-03,0.02,<LOD,-0.025,Aina Rahman
+S08,2,Extract 5 mg/mL,2026-08-03,0.043,<LOD,-0.002,Daniel Lim
+S08,3,Extract 5 mg/mL,2026-08-03,0.02,<LOD,-0.025,Daniel Lim
+S09,1,Control,2026-08-03,0.956,48.51,0.911,Daniel Lim
+S09,2,Control,2026-08-03,0.864,43.74,0.819,Daniel Lim
+S09,3,Control,2026-08-03,0.902,45.7,0.857,Aina Rahman
+S10,1,Extract 1 mg/mL,2026-08-10,0.596,29.74,0.551,Aina Rahman
+S10,2,Extract 1 mg/mL,2026-08-10,0.66,33.08,0.615,Aina Rahman
+S10,3,Extract 1 mg/mL,2026-08-10,0.616,30.77,0.571,Daniel Lim
+S11,1,Extract 5 mg/mL,2026-08-10,0.104,<LOD,0.059,Aina Rahman
+S11,2,Extract 5 mg/mL,2026-08-10,0.046,<LOD,0.001,Daniel Lim
+S11,3,Extract 5 mg/mL,2026-08-10,0.167,7.38,0.122,Aina Rahman
+S12,1,Control,2026-08-10,0.883,44.69,0.838,Daniel Lim
+S12,2,Control,2026-08-10,0.918,46.55,0.873,Daniel Lim
+S12,3,Control,2026-08-10,0.7,35.2,0.655,Daniel Lim
+S13,1,Extract 1 mg/mL,2026-08-10,0.639,32.01,0.594,Aina Rahman
+S13,2,Extract 1 mg/mL,2026-08-10,0.469,23.13,0.424,Aina Rahman
+S13,3,Extract 1 mg/mL,2026-08-10,0.523,25.94,0.478,Daniel Lim
+S14,1,Extract 5 mg/mL,2026-08-10,0.181,8.11,0.136,Aina Rahman
+S14,2,Extract 5 mg/mL,2026-08-10,0.047,<LOD,0.002,Aina Rahman
+S14,3,Extract 5 mg/mL,2026-08-10,0.177,7.91,0.132,Daniel Lim
+S15,1,Control,2026-08-10,0.727,36.6,0.682,Daniel Lim
+S15,2,Control,2026-08-10,0.86,43.51,0.815,Aina Rahman
+S15,3,Control,2026-08-10,0.851,43.05,0.806,Daniel Lim
+S16,1,Extract 1 mg/mL,2026-08-10,0.727,36.59,0.682,Aina Rahman
+S16,2,Extract 1 mg/mL,2026-08-10,0.628,31.44,0.583,Aina Rahman
+S16,3,Extract 1 mg/mL,2026-08-10,0.516,25.59,0.471,Daniel Lim
+S17,1,Extract 5 mg/mL,2026-08-10,0.118,<LOD,0.073,Daniel Lim
+S17,2,Extract 5 mg/mL,2026-08-10,0.09,<LOD,0.045,Aina Rahman
+S17,3,Extract 5 mg/mL,2026-08-10,0.255,11.96,0.21,Aina Rahman
+S18,1,Control,2026-08-10,0.96,48.73,0.915,Daniel Lim
+S18,2,Control,2026-08-10,0.991,50.33,0.946,Daniel Lim
+S18,3,Control,2026-08-10,0.928,47.05,0.883,Daniel Lim
+S19,1,Extract 1 mg/mL,2026-08-10,0.536,26.62,0.491,Daniel Lim
+S19,2,Extract 1 mg/mL,2026-08-10,0.536,26.62,0.491,Daniel Lim
+S19,3,Extract 1 mg/mL,2026-08-10,0.483,23.87,0.438,Aina Rahman
+S20,1,Extract 5 mg/mL,2026-08-17,0.072,<LOD,0.027,Daniel Lim
+S20,2,Extract 5 mg/mL,2026-08-17,0.138,5.89,0.093,Daniel Lim
+S20,3,Extract 5 mg/mL,2026-08-17,0.166,7.35,0.121,Daniel Lim
+S21,1,Control,2026-08-17,0.762,38.38,0.717,Aina Rahman
+S21,2,Control,2026-08-17,0.9,45.57,0.855,Daniel Lim
+S21,3,Control,2026-08-17,0.961,48.75,0.916,Aina Rahman
+S22,1,Extract 1 mg/mL,2026-08-17,0.617,30.86,0.572,Aina Rahman
+S22,2,Extract 1 mg/mL,2026-08-17,0.623,31.18,0.578,Aina Rahman
+S22,3,Extract 1 mg/mL,2026-08-17,0.581,28.95,0.536,Aina Rahman
+S23,1,Extract 5 mg/mL,2026-08-17,0.056,<LOD,0.011,Aina Rahman
+S23,2,Extract 5 mg/mL,2026-08-17,0.131,5.51,0.086,Daniel Lim
+S23,3,Extract 5 mg/mL,2026-08-17,0.163,7.22,0.118,Aina Rahman
+S24,1,Control,2026-08-17,0.918,46.53,0.873,Aina Rahman
+S24,2,Control,2026-08-17,1.02,51.84,0.975,Aina Rahman
+S24,3,Control,2026-08-17,1.02,51.83,0.975,Aina Rahman
+S25,1,Extract 1 mg/mL,2026-08-17,0.573,28.54,0.528,Aina Rahman
+S25,2,Extract 1 mg/mL,2026-08-17,0.551,27.42,0.506,Daniel Lim
+S25,3,Extract 1 mg/mL,2026-08-17,0.418,20.46,0.373,Daniel Lim
+S26,1,Extract 5 mg/mL,2026-08-17,0.214,9.85,0.169,Aina Rahman
+S26,2,Extract 5 mg/mL,2026-08-17,0.02,<LOD,-0.025,Daniel Lim
+S26,3,Extract 5 mg/mL,2026-08-17,0.042,<LOD,-0.003,Daniel Lim
+S27,1,Control,2026-08-17,0.903,45.77,0.858,Daniel Lim
+S27,2,Control,2026-08-17,0.951,48.26,0.906,Daniel Lim
+S27,3,Control,2026-08-17,0.884,44.77,0.839,Aina Rahman
+S28,1,Extract 1 mg/mL,2026-08-17,0.661,33.16,0.616,Aina Rahman
+S28,2,Extract 1 mg/mL,2026-08-17,0.741,37.3,0.696,Aina Rahman
+S28,3,Extract 1 mg/mL,2026-08-17,0.659,33.05,0.614,Daniel Lim
+S29,1,Extract 5 mg/mL,2026-08-17,0.034,<LOD,-0.011,Aina Rahman
+S29,2,Extract 5 mg/mL,2026-08-17,0.105,<LOD,0.06,Aina Rahman
+S29,3,Extract 5 mg/mL,2026-08-17,0.24,11.22,0.195,Daniel Lim
