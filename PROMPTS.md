@@ -5,6 +5,8 @@ All of these work on a free account. Check every output before you use it.
 
 Before you paste anything: no student records, unpublished data, exam papers or confidential grant documents on a personal account. See [Working with data you cannot share](synthetic-twin/README.md).
 
+Writing a manuscript has its own guide, with one prompt per step: [manuscript/](manuscript/).
+
 ## Reading and literature
 
 **1. Understand a paper.** Attach or paste the paper.

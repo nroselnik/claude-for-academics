@@ -8,6 +8,8 @@ Assoc. Prof. Dr. Nik Fadzly N. Rosely,
 
 * [`slides/01_4D_AI_Fluency_Framework.pdf`](slides/01_4D_AI_Fluency_Framework.pdf): the 4D framework (Delegation, Description, Discernment, Diligence).
 * [`slides/02_What_Claude_Can_Do.pdf`](slides/02_What_Claude_Can_Do.pdf): science stories, things to try, analysing confidential data, and three cases from my own work.
+* [`slides/03_Writing_a_Manuscript_with_Claude.pdf`](slides/03_Writing_a_Manuscript_with_Claude.pdf): a six-step workflow for writing a paper with Claude, and Claude Science.
+* [`manuscript/`](manuscript/): every manuscript prompt, a disclosure statement, and the Claude Science demo.
 * [`PROMPTS.md`](PROMPTS.md): every prompt from the workshop, ready to copy.
 * [`build-guides/`](build-guides/): step-by-step prompts to build your own FYP tracker, postgraduate tracker and day planner agent.
 * [`synthetic-twin/`](synthetic-twin/): a notebook and script that make a fake copy of your data, so AI can write your analysis code without seeing the real data.
