@@ -9,6 +9,7 @@ Assoc. Prof. Dr. Nik Fadzly N. Rosely, PPSK Digital Champion
 * [`slides/01_4D_AI_Fluency_Framework.pdf`](slides/01_4D_AI_Fluency_Framework.pdf): the 4D framework (Delegation, Description, Discernment, Diligence).
 * [`slides/02_What_Claude_Can_Do.pdf`](slides/02_What_Claude_Can_Do.pdf): science stories, things to try, analysing confidential data, and three cases from my own work.
 * [`PROMPTS.md`](PROMPTS.md): every prompt from the workshop, ready to copy.
+* [`build-guides/`](build-guides/): step-by-step prompts to build your own FYP tracker, postgraduate tracker and day planner agent.
 * [`synthetic-twin/`](synthetic-twin/): a notebook and script that make a fake copy of your data, so AI can write your analysis code without seeing the real data.
 * [`practice-data/`](practice-data/): two fictional datasets to practise on, a turtle nesting log and a lab protein assay.
 
